@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-11-29T15:52:36",
+  "config": {
+    "namespace": "ai-models",
+    "deployment": "ollama",
+    "selector": "app=ollama",
+    "model": "qwen2.5:0.5b",
+    "replicas": null,
+    "levels": [
+      6
+    ],
+    "duration": 12.0,
+    "num_predict": 64,
+    "num_thread": 2,
+    "timeout": 180,
+    "gain": 0.1,
+    "patience": 2,
+    "rollout_timeout": 300,
+    "url": null,
+    "no_pull": false,
+    "no_restore": false
+  },
+  "runs": [
+    {
+      "replicas": 3,
+      "pods": [
+        "ollama-75bd6564d8-g9wkd",
+        "ollama-75bd6564d8-jkpcd",
+        "ollama-75bd6564d8-k8zl8"
+      ],
+      "levels": [
+        {
+          "concurrency": 6,
+          "ok": 25,
+          "errors": 0,
+          "elapsed_s": 15.65,
+          "req_per_s": 1.598,
+          "tokens_per_s": 89.4,
+          "p50_s": 3.62,
+          "p95_s": 4.43,
+          "max_s": 5.1,
+          "per_pod": {
+            "ollama-75bd6564d8-g9wkd": 9,
+            "ollama-75bd6564d8-jkpcd": 8,
+            "ollama-75bd6564d8-k8zl8": 8
+          },
+          "sample_error": null
+        }
+      ],
+      "saturated_at": null
+    }
+  ]
+}

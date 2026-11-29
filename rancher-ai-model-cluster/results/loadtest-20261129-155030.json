@@ -1,0 +1,341 @@
+{
+  "timestamp": "2026-11-29T15:50:30",
+  "config": {
+    "namespace": "ai-models",
+    "deployment": "ollama",
+    "selector": "app=ollama",
+    "model": "qwen2.5:0.5b",
+    "replicas": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "levels": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "duration": 20,
+    "num_predict": 64,
+    "num_thread": 4,
+    "timeout": 180,
+    "gain": 0.1,
+    "patience": 2,
+    "rollout_timeout": 300,
+    "url": null,
+    "no_pull": false,
+    "no_restore": false
+  },
+  "runs": [
+    {
+      "replicas": 1,
+      "pods": [
+        "ollama-75bd6564d8-jkpcd"
+      ],
+      "levels": [
+        {
+          "concurrency": 1,
+          "ok": 29,
+          "errors": 0,
+          "elapsed_s": 20.57,
+          "req_per_s": 1.41,
+          "tokens_per_s": 80.4,
+          "p50_s": 0.78,
+          "p95_s": 0.84,
+          "max_s": 0.86,
+          "per_pod": {
+            "ollama-75bd6564d8-jkpcd": 29
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 2,
+          "ok": 30,
+          "errors": 0,
+          "elapsed_s": 21.02,
+          "req_per_s": 1.427,
+          "tokens_per_s": 81.5,
+          "p50_s": 1.53,
+          "p95_s": 1.68,
+          "max_s": 1.69,
+          "per_pod": {
+            "ollama-75bd6564d8-jkpcd": 30
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 4,
+          "ok": 33,
+          "errors": 0,
+          "elapsed_s": 21.78,
+          "req_per_s": 1.515,
+          "tokens_per_s": 82.2,
+          "p50_s": 2.66,
+          "p95_s": 3.16,
+          "max_s": 3.19,
+          "per_pod": {
+            "ollama-75bd6564d8-jkpcd": 33
+          },
+          "sample_error": null
+        }
+      ],
+      "saturated_at": 1
+    },
+    {
+      "replicas": 2,
+      "pods": [
+        "ollama-75bd6564d8-jkpcd",
+        "ollama-75bd6564d8-k8zl8"
+      ],
+      "levels": [
+        {
+          "concurrency": 1,
+          "ok": 31,
+          "errors": 0,
+          "elapsed_s": 20.71,
+          "req_per_s": 1.497,
+          "tokens_per_s": 79.9,
+          "p50_s": 0.77,
+          "p95_s": 0.83,
+          "max_s": 0.86,
+          "per_pod": {
+            "ollama-75bd6564d8-jkpcd": 16,
+            "ollama-75bd6564d8-k8zl8": 15
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 2,
+          "ok": 37,
+          "errors": 0,
+          "elapsed_s": 20.85,
+          "req_per_s": 1.775,
+          "tokens_per_s": 95.1,
+          "p50_s": 1.29,
+          "p95_s": 1.75,
+          "max_s": 1.84,
+          "per_pod": {
+            "ollama-75bd6564d8-jkpcd": 19,
+            "ollama-75bd6564d8-k8zl8": 18
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 4,
+          "ok": 37,
+          "errors": 0,
+          "elapsed_s": 22.17,
+          "req_per_s": 1.669,
+          "tokens_per_s": 96.2,
+          "p50_s": 2.44,
+          "p95_s": 3.56,
+          "max_s": 3.74,
+          "per_pod": {
+            "ollama-75bd6564d8-jkpcd": 19,
+            "ollama-75bd6564d8-k8zl8": 18
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 8,
+          "ok": 44,
+          "errors": 0,
+          "elapsed_s": 23.99,
+          "req_per_s": 1.834,
+          "tokens_per_s": 96.7,
+          "p50_s": 4.17,
+          "p95_s": 5.22,
+          "max_s": 5.64,
+          "per_pod": {
+            "ollama-75bd6564d8-jkpcd": 22,
+            "ollama-75bd6564d8-k8zl8": 22
+          },
+          "sample_error": null
+        }
+      ],
+      "saturated_at": 2
+    },
+    {
+      "replicas": 4,
+      "pods": [
+        "ollama-75bd6564d8-g9wkd",
+        "ollama-75bd6564d8-jkpcd",
+        "ollama-75bd6564d8-k8zl8",
+        "ollama-75bd6564d8-v5s4g"
+      ],
+      "levels": [
+        {
+          "concurrency": 1,
+          "ok": 28,
+          "errors": 0,
+          "elapsed_s": 20.29,
+          "req_per_s": 1.38,
+          "tokens_per_s": 77.7,
+          "p50_s": 0.8,
+          "p95_s": 0.88,
+          "max_s": 0.89,
+          "per_pod": {
+            "ollama-75bd6564d8-g9wkd": 7,
+            "ollama-75bd6564d8-jkpcd": 7,
+            "ollama-75bd6564d8-k8zl8": 7,
+            "ollama-75bd6564d8-v5s4g": 7
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 2,
+          "ok": 37,
+          "errors": 0,
+          "elapsed_s": 20.5,
+          "req_per_s": 1.805,
+          "tokens_per_s": 95.4,
+          "p50_s": 1.31,
+          "p95_s": 1.39,
+          "max_s": 1.43,
+          "per_pod": {
+            "ollama-75bd6564d8-g9wkd": 10,
+            "ollama-75bd6564d8-jkpcd": 9,
+            "ollama-75bd6564d8-k8zl8": 9,
+            "ollama-75bd6564d8-v5s4g": 9
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 4,
+          "ok": 38,
+          "errors": 0,
+          "elapsed_s": 20.91,
+          "req_per_s": 1.817,
+          "tokens_per_s": 96.4,
+          "p50_s": 2.3,
+          "p95_s": 3.25,
+          "max_s": 3.69,
+          "per_pod": {
+            "ollama-75bd6564d8-g9wkd": 10,
+            "ollama-75bd6564d8-jkpcd": 10,
+            "ollama-75bd6564d8-k8zl8": 9,
+            "ollama-75bd6564d8-v5s4g": 9
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 8,
+          "ok": 43,
+          "errors": 0,
+          "elapsed_s": 24.89,
+          "req_per_s": 1.728,
+          "tokens_per_s": 98.2,
+          "p50_s": 4.51,
+          "p95_s": 5.99,
+          "max_s": 6.89,
+          "per_pod": {
+            "ollama-75bd6564d8-g9wkd": 11,
+            "ollama-75bd6564d8-jkpcd": 11,
+            "ollama-75bd6564d8-k8zl8": 11,
+            "ollama-75bd6564d8-v5s4g": 10
+          },
+          "sample_error": null
+        }
+      ],
+      "saturated_at": 2
+    },
+    {
+      "replicas": 6,
+      "pods": [
+        "ollama-75bd6564d8-87qs4",
+        "ollama-75bd6564d8-9z8qf",
+        "ollama-75bd6564d8-g9wkd",
+        "ollama-75bd6564d8-jkpcd",
+        "ollama-75bd6564d8-k8zl8",
+        "ollama-75bd6564d8-v5s4g"
+      ],
+      "levels": [
+        {
+          "concurrency": 1,
+          "ok": 29,
+          "errors": 0,
+          "elapsed_s": 20.73,
+          "req_per_s": 1.399,
+          "tokens_per_s": 78.2,
+          "p50_s": 0.81,
+          "p95_s": 0.86,
+          "max_s": 0.86,
+          "per_pod": {
+            "ollama-75bd6564d8-87qs4": 5,
+            "ollama-75bd6564d8-9z8qf": 5,
+            "ollama-75bd6564d8-g9wkd": 5,
+            "ollama-75bd6564d8-jkpcd": 5,
+            "ollama-75bd6564d8-k8zl8": 5,
+            "ollama-75bd6564d8-v5s4g": 4
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 2,
+          "ok": 36,
+          "errors": 0,
+          "elapsed_s": 21.11,
+          "req_per_s": 1.705,
+          "tokens_per_s": 93.7,
+          "p50_s": 1.31,
+          "p95_s": 1.42,
+          "max_s": 1.48,
+          "per_pod": {
+            "ollama-75bd6564d8-87qs4": 6,
+            "ollama-75bd6564d8-9z8qf": 6,
+            "ollama-75bd6564d8-g9wkd": 6,
+            "ollama-75bd6564d8-jkpcd": 6,
+            "ollama-75bd6564d8-k8zl8": 6,
+            "ollama-75bd6564d8-v5s4g": 6
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 4,
+          "ok": 39,
+          "errors": 0,
+          "elapsed_s": 21.61,
+          "req_per_s": 1.804,
+          "tokens_per_s": 99.0,
+          "p50_s": 2.52,
+          "p95_s": 2.66,
+          "max_s": 2.77,
+          "per_pod": {
+            "ollama-75bd6564d8-87qs4": 7,
+            "ollama-75bd6564d8-9z8qf": 7,
+            "ollama-75bd6564d8-g9wkd": 7,
+            "ollama-75bd6564d8-jkpcd": 6,
+            "ollama-75bd6564d8-k8zl8": 6,
+            "ollama-75bd6564d8-v5s4g": 6
+          },
+          "sample_error": null
+        },
+        {
+          "concurrency": 8,
+          "ok": 41,
+          "errors": 0,
+          "elapsed_s": 23.01,
+          "req_per_s": 1.782,
+          "tokens_per_s": 100.2,
+          "p50_s": 3.99,
+          "p95_s": 7.0,
+          "max_s": 7.29,
+          "per_pod": {
+            "ollama-75bd6564d8-87qs4": 7,
+            "ollama-75bd6564d8-9z8qf": 7,
+            "ollama-75bd6564d8-g9wkd": 7,
+            "ollama-75bd6564d8-jkpcd": 7,
+            "ollama-75bd6564d8-k8zl8": 7,
+            "ollama-75bd6564d8-v5s4g": 6
+          },
+          "sample_error": null
+        }
+      ],
+      "saturated_at": 2
+    }
+  ]
+}
